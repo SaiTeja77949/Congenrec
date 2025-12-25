@@ -1,0 +1,2 @@
+dataset,num_users,num_items,num_interactions,num_sequences,avg_seq_len,max_seq_len
+TaFeng,9629,10829,489445,9629,50.830304289126595,1178
